@@ -16,4 +16,4 @@ A given list of numbers a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>, . . . is an
 |General term |a<sub>n</sub> = a + (n-1)d |
 |Sum of first N terms|S<sub>n</sub> = (n/2) (2a + (n-1)d)|
 |Sum of first N terms|S<sub>n</sub> = (n/2) (first term + last term)|
-
+|Arithmetic Mean of two numbers a and b | (a + b)/2 |
