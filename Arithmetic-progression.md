@@ -11,7 +11,7 @@ A given list of numbers a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>, . . . is an
 #### Key formulas
 |Description| Formula|
 |-|-|
-|General form |a, a + d, a + 2d, a + 3d, ...|
+|General form |a, a+d, a+2d, a+3d, ...|
 |Nth term |a<sub>n</sub> = a + (n-1)d |
 |General term |a<sub>n</sub> = a + (n-1)d |
 |Sum of first N terms|S<sub>n</sub> = (n/2) (2a + (n-1)d)|
